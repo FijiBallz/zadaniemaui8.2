@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zadaniemaui8._2.MainPage">
+
+	<ScrollView>
+		<StackLayout Padding="30" Spacing="20" VerticalOptions="Center">
+
+			<Label Text="Szczegóły Produktu" 
+                   FontSize="26" 
+                   FontAttributes="Bold" 
+                   TextColor="#2C3E50"
+                   HorizontalOptions="Center" 
+                   Margin="0,0,0,10" />
+
+			<Border StrokeThickness="1" Stroke="#E0E0E0" Padding="20" BackgroundColor="White">
+				<StackLayout Spacing="15">
+
+					<StackLayout Spacing="3">
+						<Label Text="Nazwa:" FontSize="14" TextColor="#7F8C8D" FontAttributes="Bold" />
+						<Label Text="{Binding Nazwa}" FontSize="20" FontAttributes="Bold" TextColor="#2C3E50" />
+					</StackLayout>
+
+					<StackLayout Spacing="3">
+						<Label Text="Cena:" FontSize="14" TextColor="#7F8C8D" FontAttributes="Bold" />
+						<Label Text="{Binding Cena, StringFormat='{0:F2} zł'}" FontSize="20" FontAttributes="Bold" TextColor="#27AE60" />
+					</StackLayout>
+
+					<StackLayout Spacing="3">
+						<Label Text="Opis:" FontSize="14" TextColor="#7F8C8D" FontAttributes="Bold" />
+						<Label Text="{Binding Opis}" FontSize="16" TextColor="#34495E" LineBreakMode="WordWrap" />
+					</StackLayout>
+
+				</StackLayout>
+			</Border>
+
+		</StackLayout>
+	</ScrollView>
+
+</ContentPage>
